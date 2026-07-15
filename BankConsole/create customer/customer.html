@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Customer Dashboard</title>
+    <style>
+     .header { height: 15vh; background-color: aqua; display: flex; align-items: center; justify-content: center; }
+     .herosection { height: 75vh; display: flex; }
+     .sidebar { width: 30vw; background-color: blue; display: grid; grid-template-columns: 1fr; gap: 10px; padding: 10px; }
+     .sidebar button { padding: 10px; font-size: 16px; cursor: pointer; }
+     .workarea { width: 70vw; background-color: hotpink; padding: 20px; overflow-y: auto; }
+     .footer { height: 10vh; background-color: darkgray; }
+      section { height: 90%; width: 90%; display: flex; flex-direction: column; align-items: center; justify-content: center; display: none; margin-left: 30px; }
+      #svc { background-color: green; display: block; }
+      #scc { background-color: yellow; }
+      #sdc { background-color: orange; }
+      #suc { background-color: brown; }
+      input { margin: 5px; padding: 8px; width: 80%; }
+    </style>
+  </head>
+  <body>
+    <div class="header"><h1>Customer Management System</h1></div>
+    <div class="herosection">
+      <div class="sidebar">
+        <button id="btn-vc">VIEW CUSTOMERS</button>
+        <button id="btn-cc">CREATE CUSTOMER</button>
+        <button id="btn-dc">DELETE CUSTOMER</button>
+        <button id="btn-uc">UPDATE CUSTOMER</button>
+        <button id="btn-logout">LOGOUT</button>
+      </div>
+      <div class="workarea">
+        <section class="sections" id="svc"><h1>VIEW CUSTOMERS</h1><p>Customer list will appear here</p></section>
+        
+        <section class="sections" id="scc">
+          <h1>CREATE CUSTOMERS</h1>
+          <form action="/createCustomer" method="POST">
+            <input type="text" name="cacc" placeholder="Account No" required><br>
+            <input type="text" name="cname" placeholder="Name" required><br>
+            <input type="text" name="cmobile" placeholder="Mobile" required><br>
+            <input type="email" name="cemail" placeholder="Email" required><br>
+            <input type="number" name="cbalance" placeholder="Balance" required><br>
+            <button type="submit">Create Customer</button>
+          </form>
+        </section>
+        
+        <section class="sections" id="sdc"><h1>DELETE CUSTOMER</h1><p>Delete form will go here</p></section>
+        <section class="sections" id="suc"><h1>UPDATE CUSTOMER</h1><p>Update form will go here</p></section>
+      </div>
+    </div>
+    <div class="footer"></div>
+    
+    <script>
+      let b1 = document.getElementById("btn-vc");
+      let b2 = document.getElementById("btn-cc");
+      let b3 = document.getElementById("btn-dc");
+      let b4 = document.getElementById("btn-uc");
+      let b5 = document.getElementById("btn-logout");
+
+      function hideAll() {
+        let arr = document.getElementsByClassName("sections");
+        for (let i = 0; i < arr.length; i++) {
+          arr[i].style.display = "none";
+        }
+      }
+
+      b1.addEventListener("click", function () { hideAll(); document.getElementById("svc").style.display = "block"; });
+      b2.addEventListener("click", function () { hideAll(); document.getElementById("scc").style.display = "block"; });
+      b3.addEventListener("click", function () { hideAll(); document.getElementById("sdc").style.display = "block"; });
+      b4.addEventListener("click", function () { hideAll(); document.getElementById("suc").style.display = "block"; });
+      b5.addEventListener("click", function () { alert("Logout clicked"); });
+    </script>
+  </body>
+</html>

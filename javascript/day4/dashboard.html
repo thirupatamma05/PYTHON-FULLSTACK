@@ -1,0 +1,159 @@
+<!doctype html>
+<html>
+<head>
+    <title>Bank Management System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f0f0f0;
+        }
+        .header {
+            background: #2c3e50;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .top-menu {
+            background: #34495e;
+            padding: 10px;
+            text-align: right;
+        }
+        .top-menu button {
+            margin: 0 5px;
+            padding: 8px 15px;
+            border: none;
+            background: #c0392b;
+            color: white;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        .container {
+            display: flex;
+            margin: 10px;
+        }
+        .sidebar {
+            width: 20%;
+            background: white;
+            padding: 10px;
+            border-radius: 5px;
+            box-shadow: 0 0 5px #ccc;
+        }
+        .sidebar button {
+            width: 100%;
+            padding: 12px;
+            margin: 5px 0;
+            border: none;
+            background: #3498db;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 4px;
+            text-align: left;
+        }
+        .sidebar button:hover {
+            background: #2980b9;
+        }
+        .sidebar .bank-btn {
+            background: #27ae60;
+        }
+        .sidebar .bank-btn:hover {
+            background: #1e8449;
+        }
+        .main-content {
+            width: 80%;
+            background: white;
+            margin-left: 10px;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 0 5px #ccc;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        th {
+            background: #3498db;
+            color: white;
+            padding: 10px;
+            text-align: center;
+        }
+        td {
+            padding: 8px;
+            text-align: center;
+        }
+        tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        BANK CUSTOMER MANAGEMENT SYSTEM
+    </div>
+
+    <div class="top-menu">
+        <button style="background: #c0392b;">Logout</button>
+    </div>
+
+    <div class="container">
+        <!-- Left Sidebar -->
+        <div class="sidebar">
+            <button>View Customer</button>
+            <button>Create Customer</button>
+            <button>Delete Customer</button>
+            <button>Update</button>
+            
+            <hr>
+            
+            <button class="bank-btn">Deposit</button>
+            <button class="bank-btn">Credit</button>
+            <button class="bank-btn">Change Password</button>
+        </div>
+
+        <!-- Right Table -->
+        <div class="main-content">
+            <h3>Customer Details</h3>
+            <table>
+                <tr>
+                    <th>CID</th>
+                    <th>CN</th>
+                    <th>CM</th>
+                    <th>CA</th>
+                    <th>CB</th>
+                </tr>
+                <tr>
+                    <td>101</td>
+                    <td>Ravi</td>
+                    <td>9876543210</td>
+                    <td>Hyderabad</td>
+                    <td>5000</td>
+                </tr>
+                <tr>
+                    <td>102</td>
+                    <td>Priya</td>
+                    <td>9123456789</td>
+                    <td>Vijayawada</td>
+                    <td>12000</td>
+                </tr>
+                <tr>
+                    <td>103</td>
+                    <td>Aman</td>
+                    <td>9988776655</td>
+                    <td>Guntur</td>
+                    <td>8000</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>

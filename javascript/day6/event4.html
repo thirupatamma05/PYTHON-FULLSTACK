@@ -1,0 +1,26 @@
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        /* your css here */
+    </style>
+</head>
+<body>
+    <input id="inputData" type="text"
+    <button onclick="addEle()">add</button>
+    <ul id="list-items">
+        <li>perminent</li>
+    </ul>
+    
+    <script>
+        function addEle() {
+            let data = document.grtElementById("inputData").value;
+            let item = document.createElement("li");
+            item.innerHTML = "<b>" + data +"</b>";
+
+            let parentItem = document.getElementById("list-items");
+            parentItem.appendChild(item);
+        }
+    </script>
+</body>
+</html>

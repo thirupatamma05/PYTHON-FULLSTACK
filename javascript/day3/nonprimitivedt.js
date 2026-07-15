@@ -1,0 +1,10 @@
+let arr = [8888, 2, 3, 4, 5];
+console.log(arr);
+console.log("length of arr is: ", arr.length);
+arr.push(100);
+console.log(arr);
+arr.unshift(111);
+console.log(arr);
+let res = arr.pop();
+console.log("poped ele: ", res);
+console.log(arr);

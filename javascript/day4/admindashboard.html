@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bank Dashboard</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", sans-serif;
+      }
+
+      body {
+        display: flex;
+        height: 100vh;
+        background: #eef2f7;
+      }
+
+      /* Sidebar */
+      .sidebar {
+        width: 250px;
+        background: linear-gradient(180deg, #0f4c81, #1976d2);
+        color: white;
+        padding: 20px;
+        box-shadow: 3px 0 10px rgba(0, 0, 0, 0.2);
+      }
+
+      .sidebar h2 {
+        text-align: center;
+        margin-bottom: 30px;
+        color: #ffd700;
+      }
+
+      .sidebar button {
+        width: 100%;
+        padding: 14px;
+        margin: 10px 0;
+        border: none;
+        border-radius: 8px;
+        background: #2ecc71;
+        color: white;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .sidebar button:hover {
+        background: #27ae60;
+        transform: translateX(5px);
+      }
+
+      /* Main Section */
+      .main {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+      }
+
+      /* Header */
+      .topbar {
+        height: 70px;
+        background: #1565c0;
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 25px;
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+      }
+
+      .topbar h1 {
+        font-size: 26px;
+      }
+
+      .logout {
+        background: #e53935;
+        color: white;
+        border: none;
+        padding: 12px 22px;
+        border-radius: 8px;
+        font-size: 15px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .logout:hover {
+        background: #b71c1c;
+      }
+
+      /* Content */
+      .content {
+        flex: 1;
+        padding: 40px;
+        background: #f8fafc;
+      }
+
+      .card {
+        background: white;
+        border-radius: 12px;
+        padding: 50px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+        text-align: center;
+      }
+
+      .card h2 {
+        color: #1565c0;
+        font-size: 32px;
+      }
+
+      .card p {
+        color: #555;
+        font-size: 18px;
+        margin-top: 15px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="sidebar">
+      <h2>BANK</h2>
+
+      <button onclick="show('View Customer')">View Customer</button>
+
+      <button onclick="show('Create Customer')">Create Customer</button>
+
+      <button onclick="show('Delete Customer')">Delete Customer</button>
+
+      <button onclick="show('Update Customer')">Update Customer</button>
+
+      <button onclick="show('Change Password')">Change Password</button>
+
+      <button onclick="show('Deposit')">Deposit</button>
+
+      <button onclick="show('Credit')">Credit</button>
+    </div>
+
+    <div class="main">
+      <div class="topbar">
+        <h1>Bank Management Dashboard</h1>
+
+        <button class="logout" onclick="logout()">Logout</button>
+      </div>
+
+      <div class="content">
+        <div class="card" id="card">
+          <h2>Welcome</h2>
+
+          <p>Select an option from the left menu.</p>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function show(page) {
+        document.getElementById("card").innerHTML =
+          "<h2>" + page + "</h2><p>You selected <b>" + page + "</b>.</p>";
+      }
+
+      function logout() {
+        if (confirm("Are you sure you want to logout?")) {
+          window.location.href = "login.html";
+        }
+      }
+    </script>
+  </body>
+</html>

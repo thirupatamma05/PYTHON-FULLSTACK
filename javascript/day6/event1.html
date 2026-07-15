@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Key Events</title>
+
+    <style>
+        body{
+            margin: 0;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+        }
+
+        h1{
+            background-color: blue;
+            color: white;
+            padding: 20px 40px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Press Any Key</h1>
+
+    <script>
+        document.addEventListener("keydown", function() {
+            document.body.style.backgroundColor = "red";
+        });
+
+        document.addEventListener("keyup", function() {
+            document.body.style.backgroundColor = "yellow";
+        });
+    </script>
+
+</body>
+</html>
